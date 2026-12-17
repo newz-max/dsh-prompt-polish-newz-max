@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prompt polish",
+    "description": "Adds a prompt-polish button below the composer. It rewrites the current draft with DSH's configured default model; the prompt-optimization template is editable from the template button, and reading AGENTS.md workspace instructions can be toggled in settings. Each click sends one additional model request and consumes tokens.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

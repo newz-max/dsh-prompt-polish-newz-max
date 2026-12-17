@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" fill="#f6f7f9"/>
+  <rect x="116" y="72" width="408" height="118" rx="16" fill="#ffffff" stroke="#dde1e7" stroke-width="2"/>
+  <rect x="142" y="98" width="300" height="8" rx="4" fill="#c7ccd3"/>
+  <rect x="142" y="116" width="210" height="8" rx="4" fill="#d9dde2"/>
+  <rect x="142" y="136" width="22" height="22" rx="6" fill="#eef0f3"/>
+  <rect x="172" y="136" width="22" height="22" rx="6" fill="#eef0f3"/>
+  <circle cx="490" cy="148" r="16" fill="#2f6fed"/>
+  <path d="M490 139l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6Z" fill="#ffffff"/>
+  <rect x="240" y="208" width="160" height="32" rx="16" fill="#e8f0ff" stroke="#c6d8ff" stroke-width="1.5"/>
+  <path d="M258 218l2.2 5 5 2.2-5 2.2-2.2 5-2.2-5-5-2.2 5-2.2 2.2-5Z" fill="#2f6fed"/>
+  <rect x="276" y="220" width="76" height="8" rx="4" fill="#2f6fed"/>
+  <rect x="412" y="208" width="56" height="32" rx="16" fill="#ffffff" stroke="#dde1e7" stroke-width="1.5"/>
+  <path d="M428 218h3M441 218h5M428 226h8M444 226h3" stroke="#6b7480" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="436" cy="218" r="2.6" fill="none" stroke="#6b7480" stroke-width="1.6"/>
+  <circle cx="440" cy="226" r="2.6" fill="none" stroke="#6b7480" stroke-width="1.6"/>
+</svg>
