@@ -595,7 +595,7 @@ async function generateOptimizedPrompt(ctx, selection, template, prompt, summary
  * @returns {Promise<void>} completion.
  */
 async function handleRequest(ctx, store, req, res) {
-  const url = new URL(req.url ?? '/', 'http://127.0.0.1')
+  const url = new URL(req.url ?? '/', 'http://localhost')
   const endpoint = url.pathname.startsWith(ROUTE) ? url.pathname.slice(ROUTE.length) || '/' : '/'
   try {
     if (req.method === 'GET' && endpoint === '/settings') {
